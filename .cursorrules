@@ -1,0 +1,34 @@
+# Kadosh Royal Ecclesia - Church Management Platform
+
+## Security Rules
+- Never expose your service role key in client-side code
+- Use environment variables for credentials
+- Always implement Row Level Security (RLS)
+
+## Code Style
+- Use TypeScript for all new code
+- Follow Next.js 14+ app router conventions
+- Use Tailwind CSS for styling
+- Implement proper error handling
+- Use Supabase for authentication and database
+- Follow React best practices with hooks
+
+## Project Structure
+- Components go in `/components`
+- Pages go in `/app`
+- Utilities go in `/lib`
+- Types go in `/types`
+- Use proper file naming conventions
+
+## Database
+- Use Supabase PostgreSQL
+- Implement RLS policies for all tables
+- Use proper foreign key relationships
+- Follow naming conventions (snake_case for DB, camelCase for code)
+
+## Authentication
+- Use Supabase Auth for all authentication
+- Implement proper session management
+- Use middleware for route protection
+- Handle auth state properly in components
+
